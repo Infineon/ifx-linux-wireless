@@ -3,11 +3,11 @@ Infineon WiFi Linux WiFi Solution - Release Notes
 
 Release Version
 ---------------
-v6.1.145-2026_0407
+v6.1.145-2026_1202
 
 Release Date
 ------------
-2026-04-07
+2026-12-04
 
 Wi-Fi Driver Change List
 ----------------------
@@ -367,92 +367,152 @@ Wi-Fi Driver Change List
  * 0354-brcmfmac-Fix-missing-NULL-pointer-check.patch
  * 0355-non-upstream-fix-channel-issues-caused-by-iw-reg-set.patch  [x]
  * 0356-non-upstream-add-bus_tuning-controls-for-SDIO-CRC-11.patch  [x]
+  * 0357-brcmfmac-update-kernel-version.patch
+ * 0358-brcmfmac-separate-send-action-frame-from-p2p-path.patch
+ * 0359-brcmfmac-port-MR1270-AFQ-txstatus-handling-and-add-A.patch
+ * 0360-brcmfmac-Upgrade-BSS-info-to-support-new-EHT-fields.patch
+ * 0361-brcmfmac-Changes-for-sdio-bus-sleep-synchronization.patch
+ * 0362-brcmfmac-fix-loading-fw-failure.patch
+ * 0363-brcmfmac-Fix-ethtool-statistics-mismatch-values-with.patch
+ * 0364-non-upstream-Supported-cipher-shows-invalid-AKM-GCMP.patch  [x]
+ * 0365-brcmfmac-KASAN-use-after-free-error-in-FMAC.patch
+ * 0366-brcmfmac-WAR-for-Tx-suppressed-packet-with-short-dat.patch
+ * 0367-brcmfmac-IW-vendor-command-for-RRM.patch
+ * 0368-brcmfmac-Explicit-DMA-configuration-to-avoid-memory-.patch
+ * 0369-brcmfmac-Enable-firmware-error-reporting-for-escan-i.patch
+ * 0370-brcmfmac-fix-802.11x-SHA256-call-trace-warning.patch
+ * 0371-brcmfmac-get-FW-return-value-via-function-parameter.patch
+ * 0372-non-upstream-send-RAM-dump-collection-compete-iovar-.patch  [x]
+ * 0373-brcmfmac-batch-RX-delivery-with-netif_receive_skb_li.patch
+ * 0374-brcmfmac-fix-APSTA-SAP-ping-regression-and-stabilize.patch
+ * 0375-wifi-nl80211-allow-PMKSA-caching-for-P2P-GO.patch
+ * 0376-brcmfmac-support-P2P-R2-USD-NAN-SDF-TX-action-frames.patch
+ * 0377-brcmfmac-support-P2P-R2-USD-NAN-SDF-RX-and-PDPA-fram.patch
+ * 0378-brcmfmac-complete-action-frame-wait-after-TX.patch
+ * 0379-brcmfmac-support-P2P-R2-PASN-authentication-frame-ro.patch
+ * 0380-brcmfmac-preserve-P2PR2-PASN-RSN-state-for-firmware.patch
+ * 0381-brcmfmac-gate-P2PR2-GCMP-RSN-handling.patch
+ * 0382-brcmfmac-handle-additional-firmware-txstatus-values.patch
+ * 0383-brcmfmac-fix-use-after-free-race-during-interface-te.patch
+ * 0384-brcmfmac-use-explicit-sta_info-iovar-request-buffer.patch
+ * 0385-brcmfmac-fix-secure-CYW55572-PCIe-bring-up.patch
+ * 0386-brcmfmac-fix-roaming-fail-when-AP-is-in-transition-m.patch
+ * 0387-brcmfmac-support-WoWL-with-in-band-SDIO-wake.patch
+ * 0388-brcmfmac-add-SDIO-throughput-profile.patch
+ * 0389-brcmfmac-cfg80211-set-host_suspend-iovar-on-suspend-.patch
+ * 0390-brcmfmac-avoid-registering-empty-WoWL-capabilities.patch
+ * 0391-brcmfmac-implement-USB-set_fcmode-bus_op.patch
+ * 0392-wifi-brcmfmac-add-AP-isolation-packet-validation-hel.patch
+ * 0393-wifi-brcmfmac-purge-AP-isolation-mappings-on-teardow.patch
+ * 0394-wifi-brcmfmac-validate-AP-RX-traffic-before-forwardi.patch
+ * 0395-wifi-brcmfmac-validate-GTK-abuse-traffic-on-STA-RX.patch
+ * 0396-brcmfmac-serialize-WoWLAN-SDIO-resume.patch
+ * 0397-brcmfmac-fix-WPA3-roam-fail.patch
+ * 0398-brcmfmac-usb-increase-RX-buffer-for-large-beacons.patch
+ * 0399-brcmfmac-pcie-add-firmware-trap-handling.patch
+ * 0400-brcmfmac-fast-path-P2P-negotiation-retry.patch
+ * 0401-brcmfmac-advertise-MBO-vendor-command-only-if-firmwa.patch
+ * 0402-brcmfmac-reject-duplicate-interface-names-early.patch
+ * 0403-brcmfmac-sdio-fix-use-after-free-of-bus-in-firmware-.patch
+ * 0404-wifi-brcmfmac-initialize-SDIO-data-work-before-clean.patch
+ * 0405-brcmfmac-cancel-rx_mode-work-after-netdev-unregister.patch
+ * 0406-brcmfmac-Fix-reorder-signal-being-dropped-issue.patch
+ * 0407-brcmfmac-sdio-fix-double-free-on-probe-failure-racin.patch
+ * 0408-wifi-brcmfmac-fix-intra-BSS-forwarding-on-a-non-isol.patch
 
         [-] means under upstream review
         [x] means no plan to upstream
 
 Hostap Change List
 -----------------
- * 0001-Adding-gitlab-CI-yml.patch
- * 0002-wpa_supplicant-Support-4-way-handshake-offload-for-F.patch
- * 0003-wpa_supplicant-Notify-Neighbor-Report-for-driver-tri.patch
- * 0004-nl80211-Report-connection-authorized-in-EVENT_ASSOC.patch
- * 0005-wpa_supplicant-Add-PMKSA-cache-for-802.1X-4-way-hand.patch
- * 0006-OpenSSL-Fix-build-with-OpenSSL-1.0.1.patch
- * 0007-DPP-Do-more-condition-test-for-AKM-type-DPP-offload.patch
- * 0008-non-upstream-defconfig_base-Add-Infineon-default-con.patch    	[x]
- * 0009-Fix-to-check-Invalid-GTK-IE-length-in-M3-at-STA.patch
- * 0010-Add-CONFIG_WPA3_SAE_AUTH_EARLY_SET-flags-and-codes.patch
- * 0011-wpa_supplicant-Support-WPA_KEY_MGMT_FT-for-eapol-off.patch
- * 0012-wpa_supplicant-suppress-deauth-for-PMKSA-caching-dis.patch
- * 0013-Fix-for-PMK-expiration-issue-through-supplicant.patch
- * 0014-SAE-Drop-PMKSA-cache-after-receiving-specific-deauth.patch
- * 0015-Avoid-deauthenticating-STA-if-the-reason-for-freeing.patch
- * 0016-wpa_supplicant-support-bgscan.patch
- * 0017-non-upstream-wl-cmd-create-interface-to-support-driv.patch    	[x]
- * 0018-non-upstream-wl-cmd-create-wl_do_cmd-as-an-entry-doi.patch    	[x]
- * 0019-non-upstream-wl-cmd-create-ops-table-to-do-wl-comman.patch    	[x]
- * 0020-non-upstream-wl-cmd-add-more-compile-flag.patch					[x]
- * 0021-Fix-dpp-config-parameter-setting.patch
- * 0022-DPP-Resolving-failure-of-dpp-configurator-exchange-f.patch
- * 0023-Enabling-SUITEB192-and-SUITEB-compile-options.patch
- * 0024-DPP-Enabling-CLI_EDIT-option-for-enrollee-plus-respo.patch
- * 0025-non-upstream-SAE-disconnect-after-PMKSA-cache-expire.patch    	[x]
- * 0026-Add-support-for-beacon-loss-roaming.patch
- * 0027-wpa_supplicant-Set-PMKSA-to-driver-while-key-mgmt-is.patch
- * 0028-Enabling-OWE-in-wpa_supplicant.patch
- * 0029-Add-link-loss-timer-on-beacon-loss.patch
- * 0030-TWT-Add-support-to-offload-TWT-Session-setup-handlin.patch
- * 0031-nl80211-Introduce-new-Vendor-header-file-for-driver-.patch
- * 0032-TWT-Use-INF-Vendor-path-to-offload-TWT-session-setup.patch
- * 0033-TWT-Use-INF-Vendor-path-to-offload-TWT-session-Teard.patch
- * 0034-TWT-Add-support-to-configure-TWT-of-a-session-using-.patch
- * 0035-Fix-for-station-sending-open-auth-instead-of-SAE-aut.patch
- * 0036-Fix-associating-failed-when-PMK-lifetime-is-set-to-1.patch
- * 0037-non-upstream-p2p_add_group-command-unification.patch	    	[x]
- * 0038-non-upstream-MBO-wpa_cli-mbo-command-by-INF-vendorID.patch    	[x]
- * 0039-Enabling-TLS-v1.3-by-default.patch
- * 0040-Disable-4-way-handshake-offload-for-DPP.patch
- * 0041-non-upstream-WNM-wpa_cli-wnm_maxilde-command-by-INF-.patch    	[x]
- * 0042-OWE-AP-enable-OWE-compile-option-for-hostapd-executi.patch
- * 0043-DPP2.0-support-DPP2.0-and-add-pfs-init-flow-on-EVENT.patch
- * 0044-non-upstream-Prevent-invalid-akm-key-mgmt-when-MFP-r.patch    	[x]
- * 0045-brcmfmac-add-a-configurable-link_loss-parameter-for-.patch
- * 0046-DPP-fix-for-akm-sae-and-add-dpp_reconfig-command-to-.patch
- * 0047-DPP-enable-CONFIG_DPP3-flag.patch
- * 0048-MLD-STA-protect-connect-CMD-attribute-MLO-support-un.patch
- * 0049-nl8211-Set-NL80211_WPA_VERSION_2-vs-_3-based-on-AKM-.patch
- * 0050-bgscan-wpa_supplicant-segment-fault-when-do-simple-b.patch
- * 0051-hostapd-calling-driver-to-remove-pmkid-while-pmk-cac.patch
- * 0052-non-upstream-Check-supported-Replay-Counters-through.patch    	[x]
- * 0053-non-upstream-WNM-fix-wnm_maxilde-coredump-and-get-em.patch    	[x]
- * 0054-non-upstream-temporarily-disable-the-compiler-optimi.patch    	[x]
- * 0055-enable-ACS-compile-option-by-default.patch
- * 0056-non-upstream-Added-support-for-PFN-offload.patch	    		[x]
- * 0057-non-upstream-Fix-SSID-corruption-of-PFN-config-to-dr.patch    	[x]
- * 0058-non-upstream-Fix-pfn_status-and-SSID-corruption-of-P.patch    	[x]
- * 0059-non-upstream-PFN-Add-support-for-remove_network-all-.patch    	[x]
- * 0060-non-upstream-Add-support-for-pfn-autoswitch.patch		    	[x]
- * 0061-non-upstream-Fix-for-pno-scan-starts-after-30sec-of-.patch    	[x]
- * 0062-non-upstream-PNO-cleanup.patch							    	[x]
- * 0063-Suite-B-Update-Proper-PMK-len-for-192bit-Suite-B-AKM.patch
- * 0064-STA-connection-status-update-with-11AX-info.patch
- * 0065-DUT-fails-to-connect-in-WPA2-when-AP-is-configured-i.patch
- * 0066-WPA3-CERT-WPA3-5.8.3-Roam-to-WPA3-transition-mode-Fa.patch
- * 0067-OWE-Enable-4way-handshake-offload-for-OWE.patch
- * 0068-non-upstream-Disable-4way-offload-for-P2P-GO.patch		    	[x]
- * 0069-Block-hostapd-config-with-mfpr-and-PSK-key_mgmt.patch
- * 0070-Fix-EAPOL-retry-issue-while-roaming-with-BTM.patch
- * 0071-non-upstream-Fix-802.1x-Preauth-roaming-doesn-t-upda.patch    	[x]
- * 0072-PNO-Check-PFN_ENABLE-configuration.patch
- * 0073-non-upstream-Update-configuration.patch					    	[x]
- * 0074-TWT-allow-TWT-offload-even-though-CONFIG_TESTING_OPT.patch
- * 0075-non-upstream-Enable-Testing-configuration-for-DPP-ce.patch	   	[x]
- * 0076-PNO-remove-PNO-SSID-from-firmware-when-remove_networ.patch
- * 0077-Add-support-for-SSID-protection-nl-vendor-command.patch
- * 0078-SSID-protection-fixes.patch
- * 0079-PNO-show-error-when-add-more-than-16-SSID-via-wpa_cl.patch
- * 0080-Fix-for-incorrect-11ac-connection-status.patch
- * 0081-TWT-fix-twt_offset-with-wrong-value.patch
+ * 0001-wpa_supplicant-Support-4-way-handshake-offload-for-F.patch
+ * 0002-wpa_supplicant-Notify-Neighbor-Report-for-driver-tri.patch
+ * 0003-nl80211-Report-connection-authorized-in-EVENT_ASSOC.patch
+ * 0004-wpa_supplicant-Add-PMKSA-cache-for-802.1X-4-way-hand.patch
+ * 0005-OpenSSL-Fix-build-with-OpenSSL-1.0.1.patch
+ * 0006-DPP-Do-more-condition-test-for-AKM-type-DPP-offload.patch
+ * 0007-non-upstream-defconfig_base-Add-Infineon-default-con.patch  [x]
+ * 0008-Fix-to-check-Invalid-GTK-IE-length-in-M3-at-STA.patch
+ * 0009-Add-CONFIG_WPA3_SAE_AUTH_EARLY_SET-flags-and-codes.patch
+ * 0010-wpa_supplicant-Support-WPA_KEY_MGMT_FT-for-eapol-off.patch
+ * 0011-wpa_supplicant-suppress-deauth-for-PMKSA-caching-dis.patch
+ * 0012-Fix-for-PMK-expiration-issue-through-supplicant.patch
+ * 0013-SAE-Drop-PMKSA-cache-after-receiving-specific-deauth.patch
+ * 0014-Avoid-deauthenticating-STA-if-the-reason-for-freeing.patch
+ * 0015-wpa_supplicant-support-bgscan.patch
+ * 0016-non-upstream-wl-cmd-create-interface-to-support-driv.patch  [x]
+ * 0017-non-upstream-wl-cmd-create-wl_do_cmd-as-an-entry-doi.patch  [x]
+ * 0018-non-upstream-wl-cmd-create-ops-table-to-do-wl-comman.patch  [x]
+ * 0019-non-upstream-wl-cmd-add-more-compile-flag.patch             [x]
+ * 0020-Fix-dpp-config-parameter-setting.patch
+ * 0021-DPP-Resolving-failure-of-dpp-configurator-exchange-f.patch
+ * 0022-Enabling-SUITEB192-and-SUITEB-compile-options.patch
+ * 0023-DPP-Enabling-CLI_EDIT-option-for-enrollee-plus-respo.patch
+ * 0024-non-upstream-SAE-disconnect-after-PMKSA-cache-expire.patch  [x]
+ * 0025-Add-support-for-beacon-loss-roaming.patch
+ * 0026-wpa_supplicant-Set-PMKSA-to-driver-while-key-mgmt-is.patch
+ * 0027-Enabling-OWE-in-wpa_supplicant.patch
+ * 0028-Add-link-loss-timer-on-beacon-loss.patch
+ * 0029-TWT-Add-support-to-offload-TWT-Session-setup-handlin.patch
+ * 0030-nl80211-Introduce-new-Vendor-header-file-for-driver-.patch
+ * 0031-TWT-Use-INF-Vendor-path-to-offload-TWT-session-setup.patch
+ * 0032-TWT-Use-INF-Vendor-path-to-offload-TWT-session-Teard.patch
+ * 0033-TWT-Add-support-to-configure-TWT-of-a-session-using-.patch
+ * 0034-Fix-for-station-sending-open-auth-instead-of-SAE-aut.patch
+ * 0035-Fix-associating-failed-when-PMK-lifetime-is-set-to-1.patch
+ * 0036-non-upstream-p2p_group_add-command-unification.patch        [x]
+ * 0037-non-upstream-MBO-wpa_cli-mbo-command-by-INF-vendorID.patch  [x]
+ * 0038-Enabling-TLS-v1.3-by-default.patch
+ * 0039-Disable-4-way-handshake-offload-for-DPP.patch
+ * 0040-non-upstream-WNM-wpa_cli-wnm_maxidle-command-by-INF-.patch  [x]
+ * 0041-OWE-AP-enable-OWE-compile-option-for-hostapd-executi.patch
+ * 0042-DPP2.0-support-DPP2.0-and-add-pfs-init-flow-on-EVENT.patch
+ * 0043-non-upstream-Prevent-invalid-akm-key-mgmt-when-MFP-r.patch  [x]
+ * 0044-bgscan-add-a-configurable-link_loss-parameter-for-bg.patch
+ * 0045-DPP-fix-for-akm-sae-and-add-dpp_reconfig-command-to-.patch
+ * 0046-DPP-enable-CONFIG_DPP3-flag.patch
+ * 0047-MLD-STA-protect-connect-CMD-attribute-MLO-support-un.patch
+ * 0048-bgscan-wpa_supplicant-segmentation-fault-when-do-sim.patch
+ * 0049-hostapd-calling-driver-to-remove-pmkid-while-pmk-cac.patch
+ * 0050-non-upstream-Check-supported-Replay-Counters-through.patch  [x]
+ * 0051-non-upstream-WNM-fix-wnm_maxidle-coredump-and-get-em.patch  [x]
+ * 0052-non-upstream-temporarily-disable-the-compiler-optimi.patch  [x]
+ * 0053-enable-ACS-compile-option-by-default.patch
+ * 0054-non-upstream-Added-support-for-PFN-offload.patch            [x]
+ * 0055-non-upstream-Fix-SSID-corruption-of-PFN-config-to-dr.patch  [x]
+ * 0056-non-upstream-Fix-pfn_status-and-SSID-corruption-of-P.patch  [x]
+ * 0057-non-upstream-PFN-Add-support-for-remove_network-all-.patch  [x]
+ * 0058-non-upstream-Add-support-for-pfn-autoswitch.patch           [x]
+ * 0059-non-upstream-Fix-for-pno-scan-starts-after-30-sec-of.patch  [x]
+ * 0060-non-upstream-PNO-cleanup.patch                              [x]
+ * 0061-Suite-B-Update-Proper-PMK-len-for-192bit-Suite-B-AKM.patch
+ * 0062-STA-connection-status-update-with-11AX-info.patch
+ * 0063-DUT-fails-to-connect-in-WPA2-when-AP-is-configured-i.patch
+ * 0064-WPA3-CERT-WPA3-5.8.3-Roam-to-WPA3-transition-mode-Fa.patch
+ * 0065-OWE-Enable-4way-handshake-offload-for-OWE.patch
+ * 0066-non-upstream-Disable-4way-offload-for-P2P-GO.patch          [x]
+ * 0067-Block-hostapd-config-with-mfpr-and-PSK-key_mgmt.patch
+ * 0068-Fix-EAPOL-retry-issue-while-roaming-with-BTM.patch
+ * 0069-non-upstream-Fix-802.1x-Preauth-roaming-doesn-t-upda.patch  [x]
+ * 0070-non-upstream-Update-configuration.patch                     [x]
+ * 0071-TWT-allow-TWT-offload-even-though-CONFIG_TESTING_OPT.patch
+ * 0072-non-upstream-Enable-Testing-configuration-for-DPP-ce.patch  [x]
+ * 0073-PNO-remove-PNO-SSID-from-firmware-when-remove_networ.patch
+ * 0074-Add-support-for-SSID-protection-nl-vendor-command.patch
+ * 0075-SSID-protection-fixes.patch
+ * 0076-PNO-show-error-when-add-more-than-16-SSID-via-wpa_cl.patch
+ * 0077-Fix-for-incorrect-11ac-connection-status.patch
+ * 0078-TWT-fix-twt_offset-with-wrong-value.patch
+ * 0079-nl80211-Fix-stale-assoc_freq-causing-WPA3-cross-band.patch
+ * 0080-P2P2-enable-NAN-USD-RX-path.patch
+ * 0081-P2P2-enable-PASN-mgmt-flow.patch
+ * 0082-P2P2-Improve-P2P2-PASN-group-formation.patch
+ * 0083-P2P2-Add-pending-PMKSA-before-association.patch
+ * 0084-P2P2-keep-PASN-group-data-cipher-on-CCMP.patch
+ * 0085-wpa_supplicant-fill-sae_transition_mode-based-on-net.patch
+ * 0086-PMKSA-fix-MBO-5.2.5.2-failing.patch
+ * 0087-wpa_supplicant-Fix-NULL-dereference-in-wired-802.1x-.patch
+ * 0088-SAE-Preserve-PMKSA-after-completed-disconnect.patch
+ * 0089-wpa_supplicant-MBO-Add-MBO-IE-to-Probe-Request-only-.patch
 
         [x] means no plan to upstream
